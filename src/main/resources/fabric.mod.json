@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "singleplayer_xray",
+  "version": "${version}",
+  "name": "X-Ray Client",
+  "description": "Clientseitige X-Ray-Ansicht für Einzelspieler und autorisierte Server.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.xray.XrayClient"] },
+  "mixins": ["singleplayer_xray.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "sodium": "=0.9.4+mc26.3"
+  }
+}

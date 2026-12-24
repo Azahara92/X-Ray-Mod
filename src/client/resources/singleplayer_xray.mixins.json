@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "de.xray.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["SodiumMeshingMixin", "SodiumModelMixin", "SodiumFluidMixin", "BlockEntityLightMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
